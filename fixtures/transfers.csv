@@ -1,0 +1,3 @@
+from,to,travel_weeks,units_limit,cost_per_case
+EU,FR,1,120,14
+FR,EU,1,64,11

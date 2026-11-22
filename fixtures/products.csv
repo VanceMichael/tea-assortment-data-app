@@ -1,0 +1,7 @@
+sku,version,grams,from_week,market,case_units,allowed_substitute
+T1,v1,120,-6,DE,12,T2
+T1,v2,90,5,DE,12,T2
+T1,v1,120,-6,FR,10,T3
+T1,v2,90,7,FR,10,T3
+T2,v1,150,-6,DE,8,T1
+T3,v1,170,-6,FR,8,T1

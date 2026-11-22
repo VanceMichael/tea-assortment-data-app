@@ -1,0 +1,4 @@
+promotion,market,lot,by_week,units,state
+P1,FR,L2,6,80,confirmed
+P2,DE,L1,6,24,confirmed
+P3,DE,L3,6,32,proposed

@@ -1,0 +1,5 @@
+lot,warehouse,sku,version,units,from_week,label_markets
+L1,EU,T1,v2,120,5,DE
+L2,EU,T1,v1,120,5,DE|FR
+L3,EU,T2,v1,88,5,DE
+L4,FR,T3,v1,96,6,FR

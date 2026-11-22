@@ -1,0 +1,90 @@
+{
+  "tables": {
+    "products": [
+      "sku",
+      "version",
+      "grams",
+      "from_week",
+      "market",
+      "case_units",
+      "allowed_substitute"
+    ],
+    "exposures": [
+      "week",
+      "market",
+      "channel",
+      "sku",
+      "available_hours",
+      "visible_oos_hours",
+      "observed_sessions"
+    ],
+    "commerce": [
+      "order",
+      "week",
+      "market",
+      "channel",
+      "requested",
+      "shipped",
+      "version",
+      "units",
+      "refund_week",
+      "reason"
+    ],
+    "stock": [
+      "lot",
+      "warehouse",
+      "sku",
+      "version",
+      "units",
+      "from_week",
+      "label_markets"
+    ],
+    "promos": [
+      "promotion",
+      "market",
+      "lot",
+      "by_week",
+      "units",
+      "state"
+    ],
+    "transfers": [
+      "from",
+      "to",
+      "travel_weeks",
+      "units_limit",
+      "cost_per_case"
+    ]
+  },
+  "links": [
+    [
+      "promos",
+      "lot",
+      "stock",
+      "lot"
+    ],
+    [
+      "stock",
+      "sku",
+      "products",
+      "sku"
+    ],
+    [
+      "exposures",
+      "sku",
+      "products",
+      "sku"
+    ],
+    [
+      "commerce",
+      "requested",
+      "products",
+      "sku"
+    ],
+    [
+      "commerce",
+      "shipped",
+      "products",
+      "sku"
+    ]
+  ]
+}
