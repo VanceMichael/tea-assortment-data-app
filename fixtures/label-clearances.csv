@@ -1,0 +1,5 @@
+notice,lot,market,expected_from,known_week,state
+F1,L1,DE,5,5,cleared
+F2,L1,FR,6,5,awaiting
+F3,L1,FR,7,6,delayed
+F4,L2,FR,5,5,cleared

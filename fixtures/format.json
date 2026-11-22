@@ -53,6 +53,24 @@
       "travel_weeks",
       "units_limit",
       "cost_per_case"
+    ],
+    "weekly-stock": [
+      "week",
+      "market",
+      "channel",
+      "sku",
+      "version",
+      "opening_units",
+      "known_week",
+      "window"
+    ],
+    "label-clearances": [
+      "notice",
+      "lot",
+      "market",
+      "expected_from",
+      "known_week",
+      "state"
     ]
   },
   "links": [
@@ -85,6 +103,30 @@
       "shipped",
       "products",
       "sku"
+    ],
+    [
+      "weekly-stock",
+      "sku",
+      "products",
+      "sku"
+    ],
+    [
+      "weekly-stock",
+      "market",
+      "products",
+      "market"
+    ],
+    [
+      "label-clearances",
+      "lot",
+      "stock",
+      "lot"
+    ],
+    [
+      "label-clearances",
+      "market",
+      "products",
+      "market"
     ]
   ]
 }
