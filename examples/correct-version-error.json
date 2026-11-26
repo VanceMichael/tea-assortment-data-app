@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "table": "commerce",
+      "op": "upsert",
+      "row": {
+        "order": "W6DE1",
+        "week": "6",
+        "market": "DE",
+        "channel": "direct",
+        "requested": "T1",
+        "shipped": "T1",
+        "version": "v1",
+        "units": "58",
+        "refund_week": "",
+        "reason": "none"
+      }
+    }
+  ]
+}

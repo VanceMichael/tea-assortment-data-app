@@ -8,6 +8,13 @@
   },
   "scripts": {
     "test": "node --test",
-    "check:materials": "node tools/check-materials.mjs"
+    "check:materials": "node tools/check-materials.mjs",
+    "plan": "node bin/tea-plan.mjs",
+    "report": "node bin/tea-plan.mjs report --out reports/latest.md",
+    "report:json": "node bin/tea-plan.mjs report --format json --out reports/latest.json",
+    "trial": "node bin/tea-plan.mjs trial --scenario high",
+    "cases": "node bin/tea-plan.mjs cases",
+    "review": "node bin/tea-plan.mjs review",
+    "init:workdata": "node bin/tea-plan.mjs init --dir workdata"
   }
 }

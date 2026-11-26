@@ -1,0 +1,4510 @@
+{
+  "meta": {
+    "tool": "tea-demand-trial",
+    "dataDir": "/workspace/fixtures",
+    "asOf": 6,
+    "targetWeek": 6,
+    "shipWeek": 6,
+    "latestSalesWeek": 5,
+    "reviewWeek": 5,
+    "returnWindowRule": "发货周 + 2 为观察截止周；asOf >= week+2 才核对净履约",
+    "versionRule": "同 SKU/market 的版本区间为 from_week 至下一版本 from_week-1"
+  },
+  "forecasts": [
+    {
+      "market": "DE",
+      "channel": "direct",
+      "requestedSku": "T1",
+      "preferredVersionAtTarget": "v2",
+      "gramsAtTarget": 90,
+      "caseUnits": 12,
+      "targetWeek": 6,
+      "window": {
+        "lookbackWeeks": null,
+        "fromWeek": -5,
+        "toWeek": 5,
+        "weeksUsed": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "excludedWeeks": [],
+        "hourBasis": "available_hours + visible_oos_hours",
+        "sessionBasis": "observed_sessions"
+      },
+      "range": {
+        "low": 38,
+        "high": 80
+      },
+      "netRange": {
+        "low": 26,
+        "high": 57
+      },
+      "netRetentionRate": 0.706,
+      "matureEvidenceWeeks": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidenceSummary": {
+        "ampleLikeWeeks": [
+          -4,
+          2,
+          3,
+          5
+        ],
+        "visibleShortageWeeks": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "ampleLikeMedianRequestedUnits": 50.5,
+        "visibleShortageMedianRequestedUnits": 48,
+        "note": "ampleLike 定义为有可售时长且缺货时长占可见时长 <=20%；strict ample 为 visible_oos_hours=0"
+      },
+      "confidence": "medium",
+      "versionChangeAcrossHistory": true,
+      "observedRequestedUnits": 563,
+      "sameChoiceUnits": 296,
+      "substitutedOutUnits": 267,
+      "medianRequestedUnits": 48,
+      "sessionLevel": 154,
+      "sessionRateUpper": 0.464,
+      "hourRateMedian": 1.212,
+      "substitution": [
+        {
+          "fromSku": "T1",
+          "toSku": "T2",
+          "targetEligibleAtTargetWeek": true,
+          "direction": "identified",
+          "reasons": [],
+          "observedOrderCount": 17,
+          "observedGrossUnits": 267,
+          "knownRefundedUnits": 155,
+          "pendingRefundUnits": 0,
+          "netRetainedUnits": 112,
+          "aggregateShareOfRequested": 0.474,
+          "shareWithinPairedWeeks": 0.557,
+          "refundRate": 0.581,
+          "retainedRate": 0.419,
+          "stockoutWindowShare": 0.557,
+          "ampleWindowShare": 0.369,
+          "strictAmpleWindowShare": 0,
+          "ampleWindowDefinition": "visible_oos_hours/(available+visible_oos)<=0.2；strict 为 OOS=0",
+          "weeklyShares": [
+            {
+              "week": -5,
+              "units": 43,
+              "share": 0.544,
+              "visibility": "visible_stockout"
+            },
+            {
+              "week": -4,
+              "units": 20,
+              "share": 0.377,
+              "visibility": "mixed"
+            },
+            {
+              "week": -3,
+              "units": 42,
+              "share": 0.575,
+              "visibility": "mixed"
+            },
+            {
+              "week": -2,
+              "units": 29,
+              "share": 0.763,
+              "visibility": "mixed"
+            },
+            {
+              "week": -1,
+              "units": 20,
+              "share": 0.513,
+              "visibility": "mixed"
+            },
+            {
+              "week": 0,
+              "units": 36,
+              "share": 0.571,
+              "visibility": "mixed"
+            },
+            {
+              "week": 1,
+              "units": 28,
+              "share": 0.683,
+              "visibility": "mixed"
+            },
+            {
+              "week": 2,
+              "units": 25,
+              "share": 0.362,
+              "visibility": "mixed"
+            },
+            {
+              "week": 4,
+              "units": 24,
+              "share": 1,
+              "visibility": "visible_stockout"
+            }
+          ],
+          "evidenceWeeks": [
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2,
+            4
+          ]
+        }
+      ],
+      "unknownDirections": [],
+      "availabilityAtOrigin": [],
+      "status": "forecast"
+    },
+    {
+      "market": "DE",
+      "channel": "direct",
+      "requestedSku": "T2",
+      "preferredVersionAtTarget": "v1",
+      "gramsAtTarget": 150,
+      "caseUnits": 8,
+      "targetWeek": 6,
+      "window": {
+        "lookbackWeeks": null,
+        "fromWeek": -5,
+        "toWeek": 4,
+        "weeksUsed": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          4
+        ],
+        "excludedWeeks": [],
+        "hourBasis": "available_hours + visible_oos_hours",
+        "sessionBasis": "observed_sessions"
+      },
+      "range": {
+        "low": 54,
+        "high": 88
+      },
+      "netRange": {
+        "low": 37,
+        "high": 62
+      },
+      "netRetentionRate": 0.699,
+      "matureEvidenceWeeks": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        4
+      ],
+      "evidenceSummary": {
+        "ampleLikeWeeks": [
+          -4,
+          0,
+          1,
+          2,
+          4
+        ],
+        "visibleShortageWeeks": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "ampleLikeMedianRequestedUnits": 63,
+        "visibleShortageMedianRequestedUnits": 68.5,
+        "note": "ampleLike 定义为有可售时长且缺货时长占可见时长 <=20%；strict ample 为 visible_oos_hours=0"
+      },
+      "confidence": "medium",
+      "versionChangeAcrossHistory": false,
+      "observedRequestedUnits": 592,
+      "sameChoiceUnits": 592,
+      "substitutedOutUnits": 0,
+      "medianRequestedUnits": 68,
+      "sessionLevel": 131,
+      "sessionRateUpper": 0.556,
+      "hourRateMedian": 3.238,
+      "substitution": [
+        {
+          "fromSku": "T2",
+          "toSku": "T1",
+          "targetEligibleAtTargetWeek": true,
+          "direction": "unknown",
+          "reasons": [
+            "合同允许替代，但时窗内没有“本来想买 A、实际收到 B”的配对订单"
+          ],
+          "observedOrderCount": 0,
+          "observedGrossUnits": 0,
+          "knownRefundedUnits": 0,
+          "pendingRefundUnits": 0,
+          "netRetainedUnits": 0,
+          "aggregateShareOfRequested": 0,
+          "shareWithinPairedWeeks": null,
+          "refundRate": null,
+          "retainedRate": null,
+          "stockoutWindowShare": null,
+          "ampleWindowShare": 0,
+          "strictAmpleWindowShare": 0,
+          "ampleWindowDefinition": "visible_oos_hours/(available+visible_oos)<=0.2；strict 为 OOS=0",
+          "weeklyShares": [],
+          "evidenceWeeks": []
+        }
+      ],
+      "unknownDirections": [
+        {
+          "market": "DE",
+          "channel": "direct",
+          "fromSku": "T2",
+          "toSku": "T1",
+          "reasons": [
+            "合同允许替代，但时窗内没有“本来想买 A、实际收到 B”的配对订单"
+          ]
+        }
+      ],
+      "availabilityAtOrigin": [],
+      "status": "forecast"
+    },
+    {
+      "market": "FR",
+      "channel": "partner",
+      "requestedSku": "T1",
+      "preferredVersionAtTarget": "v1",
+      "gramsAtTarget": 120,
+      "caseUnits": 10,
+      "targetWeek": 6,
+      "window": {
+        "lookbackWeeks": null,
+        "fromWeek": -5,
+        "toWeek": 5,
+        "weeksUsed": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          5
+        ],
+        "excludedWeeks": [
+          {
+            "week": 4,
+            "reason": "closed_window"
+          }
+        ],
+        "hourBasis": "available_hours + visible_oos_hours",
+        "sessionBasis": "observed_sessions"
+      },
+      "range": {
+        "low": 68,
+        "high": 88
+      },
+      "netRange": {
+        "low": 51,
+        "high": 67
+      },
+      "netRetentionRate": 0.76,
+      "matureEvidenceWeeks": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        4
+      ],
+      "evidenceSummary": {
+        "ampleLikeWeeks": [
+          -3,
+          5
+        ],
+        "visibleShortageWeeks": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "ampleLikeMedianRequestedUnits": 51.5,
+        "visibleShortageMedianRequestedUnits": 73.5,
+        "note": "ampleLike 定义为有可售时长且缺货时长占可见时长 <=20%；strict ample 为 visible_oos_hours=0"
+      },
+      "confidence": "medium",
+      "versionChangeAcrossHistory": false,
+      "observedRequestedUnits": 618,
+      "sameChoiceUnits": 359,
+      "substitutedOutUnits": 259,
+      "medianRequestedUnits": 73,
+      "sessionLevel": 137,
+      "sessionRateUpper": 0.595,
+      "hourRateMedian": 2.194,
+      "substitution": [
+        {
+          "fromSku": "T1",
+          "toSku": "T3",
+          "targetEligibleAtTargetWeek": true,
+          "direction": "identified",
+          "reasons": [],
+          "observedOrderCount": 16,
+          "observedGrossUnits": 259,
+          "knownRefundedUnits": 141,
+          "pendingRefundUnits": 0,
+          "netRetainedUnits": 118,
+          "aggregateShareOfRequested": 0.419,
+          "shareWithinPairedWeeks": 0.44,
+          "refundRate": 0.544,
+          "retainedRate": 0.456,
+          "stockoutWindowShare": 0.44,
+          "ampleWindowShare": 0.37,
+          "strictAmpleWindowShare": 0,
+          "ampleWindowDefinition": "visible_oos_hours/(available+visible_oos)<=0.2；strict 为 OOS=0",
+          "weeklyShares": [
+            {
+              "week": -5,
+              "units": 42,
+              "share": 0.532,
+              "visibility": "visible_stockout"
+            },
+            {
+              "week": -4,
+              "units": 15,
+              "share": 0.221,
+              "visibility": "mixed"
+            },
+            {
+              "week": -3,
+              "units": 27,
+              "share": 0.37,
+              "visibility": "mixed"
+            },
+            {
+              "week": -2,
+              "units": 33,
+              "share": 0.485,
+              "visibility": "mixed"
+            },
+            {
+              "week": -1,
+              "units": 44,
+              "share": 0.5,
+              "visibility": "mixed"
+            },
+            {
+              "week": 0,
+              "units": 35,
+              "share": 0.473,
+              "visibility": "mixed"
+            },
+            {
+              "week": 1,
+              "units": 35,
+              "share": 0.556,
+              "visibility": "mixed"
+            },
+            {
+              "week": 2,
+              "units": 28,
+              "share": 0.373,
+              "visibility": "mixed"
+            }
+          ],
+          "evidenceWeeks": [
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "unknownDirections": [],
+      "availabilityAtOrigin": [],
+      "status": "forecast"
+    },
+    {
+      "market": "FR",
+      "channel": "partner",
+      "requestedSku": "T3",
+      "preferredVersionAtTarget": "v1",
+      "gramsAtTarget": 170,
+      "caseUnits": 8,
+      "targetWeek": 6,
+      "window": {
+        "lookbackWeeks": null,
+        "fromWeek": -5,
+        "toWeek": 3,
+        "weeksUsed": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "excludedWeeks": [],
+        "hourBasis": "available_hours + visible_oos_hours",
+        "sessionBasis": "observed_sessions"
+      },
+      "range": {
+        "low": 54,
+        "high": 84
+      },
+      "netRange": {
+        "low": 38,
+        "high": 61
+      },
+      "netRetentionRate": 0.719,
+      "matureEvidenceWeeks": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidenceSummary": {
+        "ampleLikeWeeks": [
+          3
+        ],
+        "visibleShortageWeeks": [
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3
+        ],
+        "ampleLikeMedianRequestedUnits": 24,
+        "visibleShortageMedianRequestedUnits": 71,
+        "note": "ampleLike 定义为有可售时长且缺货时长占可见时长 <=20%；strict ample 为 visible_oos_hours=0"
+      },
+      "confidence": "medium",
+      "versionChangeAcrossHistory": false,
+      "observedRequestedUnits": 590,
+      "sameChoiceUnits": 590,
+      "substitutedOutUnits": 0,
+      "medianRequestedUnits": 71,
+      "sessionLevel": 145,
+      "sessionRateUpper": 0.555,
+      "hourRateMedian": 2.486,
+      "substitution": [
+        {
+          "fromSku": "T3",
+          "toSku": "T1",
+          "targetEligibleAtTargetWeek": true,
+          "direction": "unknown",
+          "reasons": [
+            "合同允许替代，但时窗内没有“本来想买 A、实际收到 B”的配对订单"
+          ],
+          "observedOrderCount": 0,
+          "observedGrossUnits": 0,
+          "knownRefundedUnits": 0,
+          "pendingRefundUnits": 0,
+          "netRetainedUnits": 0,
+          "aggregateShareOfRequested": 0,
+          "shareWithinPairedWeeks": null,
+          "refundRate": null,
+          "retainedRate": null,
+          "stockoutWindowShare": null,
+          "ampleWindowShare": 0,
+          "strictAmpleWindowShare": 0,
+          "ampleWindowDefinition": "visible_oos_hours/(available+visible_oos)<=0.2；strict 为 OOS=0",
+          "weeklyShares": [],
+          "evidenceWeeks": []
+        }
+      ],
+      "unknownDirections": [
+        {
+          "market": "FR",
+          "channel": "partner",
+          "fromSku": "T3",
+          "toSku": "T1",
+          "reasons": [
+            "合同允许替代，但时窗内没有“本来想买 A、实际收到 B”的配对订单"
+          ]
+        }
+      ],
+      "availabilityAtOrigin": [],
+      "status": "forecast"
+    }
+  ],
+  "unknownDirections": [
+    {
+      "market": "DE",
+      "channel": "direct",
+      "fromSku": "T2",
+      "toSku": "T1",
+      "reasons": [
+        "合同允许替代，但时窗内没有“本来想买 A、实际收到 B”的配对订单"
+      ]
+    },
+    {
+      "market": "FR",
+      "channel": "partner",
+      "fromSku": "T3",
+      "toSku": "T1",
+      "reasons": [
+        "合同允许替代，但时窗内没有“本来想买 A、实际收到 B”的配对订单"
+      ]
+    }
+  ],
+  "backtest": {
+    "asOf": 6,
+    "results": [
+      {
+        "targetWeek": -5,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 0,
+        "forecastHigh": 0,
+        "confidence": "insufficient_evidence",
+        "actualRequestedUnits": 79,
+        "actualKnownRefundUnits": 28,
+        "actualNetUnits": 51,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -3,
+        "requestedCovered": false,
+        "quantityCorrection": "上调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 32,
+            "knownWeek": -5,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -5,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T2",
+        "status": "actual_net_verified",
+        "forecastLow": 0,
+        "forecastHigh": 0,
+        "confidence": "insufficient_evidence",
+        "actualRequestedUnits": 93,
+        "actualKnownRefundUnits": 23,
+        "actualNetUnits": 70,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -3,
+        "requestedCovered": false,
+        "quantityCorrection": "上调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 144,
+            "knownWeek": -5,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -5,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 0,
+        "forecastHigh": 0,
+        "confidence": "insufficient_evidence",
+        "actualRequestedUnits": 79,
+        "actualKnownRefundUnits": 17,
+        "actualNetUnits": 62,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -3,
+        "requestedCovered": false,
+        "quantityCorrection": "上调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 24,
+            "knownWeek": -5,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -5,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T3",
+        "status": "actual_net_verified",
+        "forecastLow": 0,
+        "forecastHigh": 0,
+        "confidence": "insufficient_evidence",
+        "actualRequestedUnits": 81,
+        "actualKnownRefundUnits": 27,
+        "actualNetUnits": 54,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -3,
+        "requestedCovered": false,
+        "quantityCorrection": "上调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 120,
+            "knownWeek": -5,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -4,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 79,
+        "forecastHigh": 79,
+        "confidence": "low",
+        "actualRequestedUnits": 53,
+        "actualKnownRefundUnits": 11,
+        "actualNetUnits": 42,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -2,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 110,
+            "knownWeek": -4,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -4,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T2",
+        "status": "actual_net_verified",
+        "forecastLow": 93,
+        "forecastHigh": 93,
+        "confidence": "low",
+        "actualRequestedUnits": 68,
+        "actualKnownRefundUnits": 25,
+        "actualNetUnits": 43,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -2,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 172,
+            "knownWeek": -4,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -4,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 79,
+        "forecastHigh": 79,
+        "confidence": "low",
+        "actualRequestedUnits": 68,
+        "actualKnownRefundUnits": 10,
+        "actualNetUnits": 58,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -2,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 100,
+            "knownWeek": -4,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -4,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T3",
+        "status": "actual_net_verified",
+        "forecastLow": 81,
+        "forecastHigh": 81,
+        "confidence": "low",
+        "actualRequestedUnits": 78,
+        "actualKnownRefundUnits": 17,
+        "actualNetUnits": 61,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -2,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 150,
+            "knownWeek": -4,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -3,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 53,
+        "forecastHigh": 79,
+        "confidence": "low",
+        "actualRequestedUnits": 73,
+        "actualKnownRefundUnits": 14,
+        "actualNetUnits": 59,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -1,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 148,
+            "knownWeek": -3,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -3,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T2",
+        "status": "actual_net_verified",
+        "forecastLow": 68,
+        "forecastHigh": 98,
+        "confidence": "low",
+        "actualRequestedUnits": 54,
+        "actualKnownRefundUnits": 17,
+        "actualNetUnits": 37,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -1,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 43,
+            "knownWeek": -3,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -3,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 68,
+        "forecastHigh": 102,
+        "confidence": "low",
+        "actualRequestedUnits": 73,
+        "actualKnownRefundUnits": 19,
+        "actualNetUnits": 54,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -1,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 160,
+            "knownWeek": -3,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -3,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T3",
+        "status": "actual_net_verified",
+        "forecastLow": 78,
+        "forecastHigh": 82,
+        "confidence": "low",
+        "actualRequestedUnits": 71,
+        "actualKnownRefundUnits": 22,
+        "actualNetUnits": 49,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": -1,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 188,
+            "knownWeek": -3,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -2,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 53,
+        "forecastHigh": 92,
+        "confidence": "low",
+        "actualRequestedUnits": 38,
+        "actualKnownRefundUnits": 5,
+        "actualNetUnits": 33,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 0,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 112,
+            "knownWeek": -2,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -2,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T2",
+        "status": "actual_net_verified",
+        "forecastLow": 54,
+        "forecastHigh": 98,
+        "confidence": "low",
+        "actualRequestedUnits": 74,
+        "actualKnownRefundUnits": 29,
+        "actualNetUnits": 45,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 0,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 90,
+            "knownWeek": -2,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -2,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 68,
+        "forecastHigh": 102,
+        "confidence": "low",
+        "actualRequestedUnits": 68,
+        "actualKnownRefundUnits": 10,
+        "actualNetUnits": 58,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 0,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 170,
+            "knownWeek": -2,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -2,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T3",
+        "status": "actual_net_verified",
+        "forecastLow": 71,
+        "forecastHigh": 84,
+        "confidence": "low",
+        "actualRequestedUnits": 80,
+        "actualKnownRefundUnits": 20,
+        "actualNetUnits": 60,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 0,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 152,
+            "knownWeek": -2,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -1,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 49,
+        "forecastHigh": 78,
+        "confidence": "low",
+        "actualRequestedUnits": 39,
+        "actualKnownRefundUnits": 17,
+        "actualNetUnits": 22,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 1,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 184,
+            "knownWeek": -1,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -1,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T2",
+        "status": "actual_net_verified",
+        "forecastLow": 64,
+        "forecastHigh": 85,
+        "confidence": "low",
+        "actualRequestedUnits": 86,
+        "actualKnownRefundUnits": 29,
+        "actualNetUnits": 57,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 1,
+        "requestedCovered": false,
+        "quantityCorrection": "上调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 128,
+            "knownWeek": -1,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -1,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 68,
+        "forecastHigh": 93,
+        "confidence": "low",
+        "actualRequestedUnits": 88,
+        "actualKnownRefundUnits": 23,
+        "actualNetUnits": 65,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 1,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 210,
+            "knownWeek": -1,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": -1,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T3",
+        "status": "actual_net_verified",
+        "forecastLow": 76,
+        "forecastHigh": 84,
+        "confidence": "low",
+        "actualRequestedUnits": 70,
+        "actualKnownRefundUnits": 20,
+        "actualNetUnits": 50,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 1,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 194,
+            "knownWeek": -1,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 0,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 39,
+        "forecastHigh": 76,
+        "confidence": "low",
+        "actualRequestedUnits": 63,
+        "actualKnownRefundUnits": 20,
+        "actualNetUnits": 43,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 2,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 223,
+            "knownWeek": 0,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 0,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T2",
+        "status": "actual_net_verified",
+        "forecastLow": 68,
+        "forecastHigh": 98,
+        "confidence": "low",
+        "actualRequestedUnits": 63,
+        "actualKnownRefundUnits": 29,
+        "actualNetUnits": 34,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 2,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 208,
+            "knownWeek": 0,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 0,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 68,
+        "forecastHigh": 93,
+        "confidence": "low",
+        "actualRequestedUnits": 74,
+        "actualKnownRefundUnits": 20,
+        "actualNetUnits": 54,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 2,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 162,
+            "knownWeek": 0,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 0,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T3",
+        "status": "actual_net_verified",
+        "forecastLow": 71,
+        "forecastHigh": 84,
+        "confidence": "low",
+        "actualRequestedUnits": 54,
+        "actualKnownRefundUnits": 13,
+        "actualNetUnits": 41,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 2,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 209,
+            "knownWeek": 0,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 1,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 42,
+        "forecastHigh": 75,
+        "confidence": "medium",
+        "actualRequestedUnits": 41,
+        "actualKnownRefundUnits": 14,
+        "actualNetUnits": 27,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 3,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 212,
+            "knownWeek": 1,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 1,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T2",
+        "status": "actual_net_verified",
+        "forecastLow": 64,
+        "forecastHigh": 93,
+        "confidence": "medium",
+        "actualRequestedUnits": 53,
+        "actualKnownRefundUnits": 3,
+        "actualNetUnits": 50,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 3,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 220,
+            "knownWeek": 1,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 1,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 69,
+        "forecastHigh": 94,
+        "confidence": "medium",
+        "actualRequestedUnits": 63,
+        "actualKnownRefundUnits": 27,
+        "actualNetUnits": 36,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 3,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 201,
+            "knownWeek": 1,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 1,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T3",
+        "status": "actual_net_verified",
+        "forecastLow": 70,
+        "forecastHigh": 83,
+        "confidence": "medium",
+        "actualRequestedUnits": 92,
+        "actualKnownRefundUnits": 20,
+        "actualNetUnits": 72,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 3,
+        "requestedCovered": false,
+        "quantityCorrection": "上调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 196,
+            "knownWeek": 1,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 2,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 40,
+        "forecastHigh": 74,
+        "confidence": "medium",
+        "actualRequestedUnits": 69,
+        "actualKnownRefundUnits": 22,
+        "actualNetUnits": 47,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 4,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 242,
+            "knownWeek": 2,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 2,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T2",
+        "status": "actual_net_verified",
+        "forecastLow": 58,
+        "forecastHigh": 92,
+        "confidence": "medium",
+        "actualRequestedUnits": 69,
+        "actualKnownRefundUnits": 23,
+        "actualNetUnits": 46,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 4,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 189,
+            "knownWeek": 2,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 2,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 68,
+        "forecastHigh": 91,
+        "confidence": "medium",
+        "actualRequestedUnits": 75,
+        "actualKnownRefundUnits": 15,
+        "actualNetUnits": 60,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 4,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 250,
+            "knownWeek": 2,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 2,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T3",
+        "status": "actual_net_verified",
+        "forecastLow": 70,
+        "forecastHigh": 88,
+        "confidence": "medium",
+        "actualRequestedUnits": 40,
+        "actualKnownRefundUnits": 3,
+        "actualNetUnits": 37,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 4,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 210,
+            "knownWeek": 2,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 3,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 40,
+        "forecastHigh": 80,
+        "confidence": "medium",
+        "actualRequestedUnits": 48,
+        "actualKnownRefundUnits": 0,
+        "actualNetUnits": 48,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 5,
+        "requestedCovered": true,
+        "quantityCorrection": "区间无需调整",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 52,
+            "knownWeek": 3,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 3,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T3",
+        "status": "actual_net_verified",
+        "forecastLow": 66,
+        "forecastHigh": 86,
+        "confidence": "medium",
+        "actualRequestedUnits": 24,
+        "actualKnownRefundUnits": 24,
+        "actualNetUnits": 0,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 5,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": []
+      },
+      {
+        "targetWeek": 4,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "actual_net_verified",
+        "forecastLow": 41,
+        "forecastHigh": 76,
+        "confidence": "medium",
+        "actualRequestedUnits": 24,
+        "actualKnownRefundUnits": 24,
+        "actualNetUnits": 0,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 6,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 0,
+            "knownWeek": 4,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 4,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T2",
+        "status": "actual_net_verified",
+        "forecastLow": 60,
+        "forecastHigh": 88,
+        "confidence": "medium",
+        "actualRequestedUnits": 32,
+        "actualKnownRefundUnits": 0,
+        "actualNetUnits": 32,
+        "pendingRefundUnits": 0,
+        "mature": true,
+        "observationDeadline": 6,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 92,
+            "knownWeek": 4,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 4,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "status": "not_scored_closed_window",
+        "reason": "weekly-stock 在当时已标记 closed；该渠道时窗没有可售/缺货可见性，不能补造销量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 40,
+            "knownWeek": 4,
+            "window": "closed"
+          }
+        ],
+        "actualRequestedUnits": 0
+      },
+      {
+        "targetWeek": 5,
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "status": "return_window_open",
+        "forecastLow": 39,
+        "forecastHigh": 79,
+        "confidence": "medium",
+        "actualRequestedUnits": 36,
+        "actualKnownRefundUnits": 0,
+        "actualNetUnits": 36,
+        "pendingRefundUnits": 0,
+        "mature": false,
+        "observationDeadline": 7,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v2",
+            "openingUnits": 120,
+            "knownWeek": 5,
+            "window": "open"
+          }
+        ]
+      },
+      {
+        "targetWeek": 5,
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "status": "return_window_open",
+        "forecastLow": 68,
+        "forecastHigh": 92,
+        "confidence": "medium",
+        "actualRequestedUnits": 30,
+        "actualKnownRefundUnits": 0,
+        "actualNetUnits": 30,
+        "pendingRefundUnits": 0,
+        "mature": false,
+        "observationDeadline": 7,
+        "requestedCovered": false,
+        "quantityCorrection": "下调首选需求量",
+        "availabilityAtOrigin": [
+          {
+            "version": "v1",
+            "openingUnits": 40,
+            "knownWeek": 5,
+            "window": "open"
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "scoredWeeks": 11,
+      "scoredCells": 38,
+      "requestedCoverage": 0.316,
+      "matureVerified": 36,
+      "pendingReturnWindows": 2
+    }
+  },
+  "corrections": {
+    "week": 5,
+    "asOf": 6,
+    "status": "corrections_ready",
+    "mature": false,
+    "corrections": [
+      {
+        "type": "quantity",
+        "market": "DE",
+        "channel": "direct",
+        "requestedSku": "T1",
+        "priorRange": {
+          "low": 39,
+          "high": 79
+        },
+        "actualRequestedUnits": 36,
+        "actualNetUnits": 36,
+        "action": "量偏高：把 DE/T1 首选量下调并复查版本/渠道"
+      },
+      {
+        "type": "quantity",
+        "market": "FR",
+        "channel": "partner",
+        "requestedSku": "T1",
+        "priorRange": {
+          "low": 68,
+          "high": 92
+        },
+        "actualRequestedUnits": 30,
+        "actualNetUnits": 30,
+        "action": "量偏高：把 FR/T1 首选量下调并复查版本/渠道"
+      }
+    ]
+  },
+  "promoRefundChecks": [],
+  "naiveComparison": [
+    {
+      "week": 5,
+      "market": "DE",
+      "channel": "direct",
+      "requestedSku": "T1",
+      "naiveShippedUnits": 36,
+      "naiveWholeCases": 3,
+      "requestedPreferredUnits": 36,
+      "substitutedOutUnits": 0,
+      "knownRefundUnits": 0,
+      "correctedRange": {
+        "low": 38,
+        "high": 80
+      },
+      "correctedHighCases": 7,
+      "visibility": "mixed",
+      "explanation": "该周没有明显跨 SKU 替代，可作为首选包装的直接销售证据"
+    },
+    {
+      "week": 5,
+      "market": "FR",
+      "channel": "partner",
+      "requestedSku": "T1",
+      "naiveShippedUnits": 30,
+      "naiveWholeCases": 3,
+      "requestedPreferredUnits": 30,
+      "substitutedOutUnits": 0,
+      "knownRefundUnits": 0,
+      "correctedRange": {
+        "low": 68,
+        "high": 88
+      },
+      "correctedHighCases": 9,
+      "visibility": "ample",
+      "explanation": "该周没有明显跨 SKU 替代，可作为首选包装的直接销售证据"
+    }
+  ],
+  "latestStockoutTrap": {
+    "week": 4,
+    "market": "DE",
+    "channel": "direct",
+    "requestedSku": "T1",
+    "requestedUnits": 24,
+    "sameChoiceUnits": 0,
+    "substitutedOutUnits": 24,
+    "knownRefundUnits": 24,
+    "shippedBySku": {
+      "T2": 24
+    },
+    "visibility": "visible_stockout"
+  },
+  "trial": {
+    "meta": {
+      "asOf": 6,
+      "targetWeek": 6,
+      "scenario": "high",
+      "shipWeek": 6,
+      "includeProposed": false
+    },
+    "locks": [
+      {
+        "promotion": "P1",
+        "market": "FR",
+        "lot": "L2",
+        "sku": "T1",
+        "version": "v1",
+        "byWeek": 6,
+        "units": 80,
+        "state": "confirmed",
+        "reservationState": "locked",
+        "locked": true,
+        "consumed": false,
+        "released": false,
+        "caseUnits": 10,
+        "fullLockedCases": 8,
+        "remainderUnits": 0,
+        "touchedCases": 8,
+        "adjustable": false,
+        "releaseRule": "confirmed 促销/样品未取消前不得释放；退款或错发核验也不构成取消"
+      },
+      {
+        "promotion": "P2",
+        "market": "DE",
+        "lot": "L1",
+        "sku": "T1",
+        "version": "v2",
+        "byWeek": 6,
+        "units": 24,
+        "state": "confirmed",
+        "reservationState": "locked",
+        "locked": true,
+        "consumed": false,
+        "released": false,
+        "caseUnits": 12,
+        "fullLockedCases": 2,
+        "remainderUnits": 0,
+        "touchedCases": 2,
+        "adjustable": false,
+        "releaseRule": "confirmed 促销/样品未取消前不得释放；退款或错发核验也不构成取消"
+      },
+      {
+        "promotion": "P3",
+        "market": "DE",
+        "lot": "L3",
+        "sku": "T2",
+        "version": "v1",
+        "byWeek": 6,
+        "units": 32,
+        "state": "proposed",
+        "reservationState": "proposed_not_locked",
+        "locked": false,
+        "consumed": false,
+        "released": false,
+        "caseUnits": 8,
+        "fullLockedCases": 4,
+        "remainderUnits": 0,
+        "touchedCases": 4,
+        "adjustable": true,
+        "releaseRule": "proposed 仅用于预案，不锁定实物"
+      }
+    ],
+    "commitments": [
+      {
+        "promotion": "P1",
+        "market": "FR",
+        "lot": "L2",
+        "units": 80,
+        "touchedCases": 8,
+        "caseUnits": 10,
+        "dueWeek": 6,
+        "route": "EU->FR",
+        "transferUnits": 80,
+        "routeFeasible": true,
+        "shipWeek": 6,
+        "arrivalWeek": 7,
+        "latestShipWeek": 5,
+        "windowStatus": "late_for_commitment_week_from_current_ship_week",
+        "attributionPreserved": true,
+        "adjustable": false
+      },
+      {
+        "promotion": "P2",
+        "market": "DE",
+        "lot": "L1",
+        "units": 24,
+        "touchedCases": 2,
+        "caseUnits": 12,
+        "dueWeek": 6,
+        "route": "direct_or_same_node",
+        "transferUnits": 24,
+        "routeFeasible": true,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "windowStatus": "window_feasible_if_dispatched_by_latest_ship_week",
+        "attributionPreserved": true,
+        "adjustable": false
+      }
+    ],
+    "cases": [
+      {
+        "caseCode": "L2-FR-C01",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 1,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C02",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 2,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C03",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 3,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C04",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 4,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C05",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 5,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C06",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 6,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C07",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 7,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C08",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 8,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L1-DE-C01",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 1,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P2"
+        ],
+        "promotion": "P2",
+        "reason": "P2 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L1-DE-C02",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 2,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P2"
+        ],
+        "promotion": "P2",
+        "reason": "P2 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L1-DE-C03",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 3,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L1-DE-C04",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 4,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L1-DE-C05",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 5,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L1-DE-C06",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 6,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C01",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 1,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C02",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 2,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C03",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 3,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C04",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 4,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C05",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 5,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C06",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 6,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C07",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 7,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C01",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 1,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C02",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 2,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C03",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 3,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C04",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 4,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C05",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 5,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C06",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 6,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C07",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 7,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C08",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 8,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "替代 T1 的试配建议"
+      },
+      {
+        "caseCode": "L4-FR-C09",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 9,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "替代 T1 的试配建议"
+      },
+      {
+        "caseCode": "L4-FR-C10",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 10,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "替代 T1 的试配建议"
+      },
+      {
+        "caseCode": "L4-FR-C11",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 11,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "替代 T1 的试配建议"
+      },
+      {
+        "caseCode": "L4-FR-C12",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 12,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "替代 T1 的试配建议"
+      },
+      {
+        "caseCode": "L1-DE-C07",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 7,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L1-DE-C08",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 8,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L1-DE-C09",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 9,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C08",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 8,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C09",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 9,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C10",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 10,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C11",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 11,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      }
+    ],
+    "nonAdjustableCases": [
+      {
+        "caseCode": "L2-FR-C01",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 1,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C02",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 2,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C03",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 3,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C04",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 4,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C05",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 5,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C06",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 6,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C07",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 7,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C08",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 8,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L1-DE-C01",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 1,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P2"
+        ],
+        "promotion": "P2",
+        "reason": "P2 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L1-DE-C02",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 2,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P2"
+        ],
+        "promotion": "P2",
+        "reason": "P2 为 locked 承诺/预案锁定；未取消前不可调"
+      }
+    ],
+    "caseSummary": [
+      {
+        "market": "DE",
+        "lockedCases": 2,
+        "suggestedCases": 18,
+        "substitutionCases": 0,
+        "onTimeCases": 18,
+        "latePossibleCases": 0
+      },
+      {
+        "market": "FR",
+        "lockedCases": 8,
+        "suggestedCases": 12,
+        "substitutionCases": 5,
+        "onTimeCases": 12,
+        "latePossibleCases": 4
+      }
+    ],
+    "allocations": [
+      {
+        "market": "DE",
+        "demandSku": "T1",
+        "shippedSku": "T1",
+        "shippedVersion": "v2",
+        "lot": "L1",
+        "cases": 4,
+        "units": 48,
+        "caseUnits": 12,
+        "substitution": false,
+        "baseline": true,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "meetsTargetWeek": true,
+        "route": "direct_or_same_node",
+        "caseCodes": [
+          "L1-DE-C03",
+          "L1-DE-C04",
+          "L1-DE-C05",
+          "L1-DE-C06"
+        ]
+      },
+      {
+        "market": "DE",
+        "demandSku": "T2",
+        "shippedSku": "T2",
+        "shippedVersion": "v1",
+        "lot": "L3",
+        "cases": 7,
+        "units": 56,
+        "caseUnits": 8,
+        "substitution": false,
+        "baseline": true,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "meetsTargetWeek": true,
+        "route": "direct_or_same_node",
+        "caseCodes": [
+          "L3-DE-C01",
+          "L3-DE-C02",
+          "L3-DE-C03",
+          "L3-DE-C04",
+          "L3-DE-C05",
+          "L3-DE-C06",
+          "L3-DE-C07"
+        ]
+      },
+      {
+        "market": "FR",
+        "demandSku": "T3",
+        "shippedSku": "T3",
+        "shippedVersion": "v1",
+        "lot": "L4",
+        "cases": 7,
+        "units": 56,
+        "caseUnits": 8,
+        "substitution": false,
+        "baseline": true,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "meetsTargetWeek": true,
+        "route": "direct_or_same_node",
+        "caseCodes": [
+          "L4-FR-C01",
+          "L4-FR-C02",
+          "L4-FR-C03",
+          "L4-FR-C04",
+          "L4-FR-C05",
+          "L4-FR-C06",
+          "L4-FR-C07"
+        ]
+      },
+      {
+        "market": "FR",
+        "demandSku": "T1",
+        "shippedSku": "T3",
+        "shippedVersion": "v1",
+        "lot": "L4",
+        "cases": 5,
+        "units": 40,
+        "caseUnits": 8,
+        "substitution": true,
+        "baseline": true,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "meetsTargetWeek": true,
+        "route": "direct_or_same_node",
+        "caseCodes": [
+          "L4-FR-C08",
+          "L4-FR-C09",
+          "L4-FR-C10",
+          "L4-FR-C11",
+          "L4-FR-C12"
+        ]
+      },
+      {
+        "market": "DE",
+        "demandSku": "T1",
+        "shippedSku": "T1",
+        "shippedVersion": "v2",
+        "lot": "L1",
+        "cases": 3,
+        "units": 36,
+        "caseUnits": 12,
+        "substitution": false,
+        "baseline": false,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "meetsTargetWeek": true,
+        "route": "direct_or_same_node",
+        "caseCodes": [
+          "L1-DE-C07",
+          "L1-DE-C08",
+          "L1-DE-C09"
+        ]
+      },
+      {
+        "market": "DE",
+        "demandSku": "T2",
+        "shippedSku": "T2",
+        "shippedVersion": "v1",
+        "lot": "L3",
+        "cases": 4,
+        "units": 32,
+        "caseUnits": 8,
+        "substitution": false,
+        "baseline": false,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "meetsTargetWeek": true,
+        "route": "direct_or_same_node",
+        "caseCodes": [
+          "L3-DE-C08",
+          "L3-DE-C09",
+          "L3-DE-C10",
+          "L3-DE-C11"
+        ]
+      }
+    ],
+    "transferProposals": [
+      {
+        "kind": "confirmed_commitment",
+        "promotion": "P1",
+        "lot": "L2",
+        "sku": "T1",
+        "version": "v1",
+        "market": "FR",
+        "fromWarehouse": "EU",
+        "toWarehouse": "FR",
+        "cases": 8,
+        "units": 80,
+        "shipWeek": 6,
+        "travelWeeks": 1,
+        "arrivalWeek": 7,
+        "latestShipWeek": 5,
+        "cost": 112,
+        "meetsWeek": false,
+        "status": "commitment_window_gap",
+        "approvalRequired": false,
+        "note": "批号归属和促销锁定不变；这里只提示履约运输窗口"
+      },
+      {
+        "kind": "late_possible_transfer",
+        "market": "FR",
+        "forDemandSku": "T1",
+        "lot": "L2",
+        "sku": "T1",
+        "version": "v1",
+        "fromWarehouse": "EU",
+        "toWarehouse": "FR",
+        "route": "EU->FR",
+        "travelWeeks": 1,
+        "possibleCases": 4,
+        "possibleUnits": 40,
+        "caseUnits": 10,
+        "shipWeek": 6,
+        "arrivalWeek": 7,
+        "latestShipWeek": 5,
+        "meetsTargetWeek": false,
+        "approvalRequired": true,
+        "status": "late_for_target_week",
+        "note": "第6周发运第7周才到，晚于目标第6周；若有第5周前已发运证据需人工确认"
+      }
+    ],
+    "lateOptions": [
+      {
+        "kind": "late_possible_transfer",
+        "market": "FR",
+        "forDemandSku": "T1",
+        "lot": "L2",
+        "sku": "T1",
+        "version": "v1",
+        "fromWarehouse": "EU",
+        "toWarehouse": "FR",
+        "route": "EU->FR",
+        "travelWeeks": 1,
+        "possibleCases": 4,
+        "possibleUnits": 40,
+        "caseUnits": 10,
+        "shipWeek": 6,
+        "arrivalWeek": 7,
+        "latestShipWeek": 5,
+        "meetsTargetWeek": false,
+        "approvalRequired": true,
+        "status": "late_for_target_week",
+        "note": "第6周发运第7周才到，晚于目标第6周；若有第5周前已发运证据需人工确认"
+      }
+    ],
+    "gaps": [
+      {
+        "market": "FR",
+        "requestedSku": "T1",
+        "scenario": "high",
+        "requiredUnits": 88,
+        "allocatedUnits": 40,
+        "gapUnits": 48,
+        "forecastRange": {
+          "low": 68,
+          "high": 88
+        },
+        "channels": [
+          "partner"
+        ]
+      },
+      {
+        "market": "FR",
+        "requestedSku": "T3",
+        "scenario": "high",
+        "requiredUnits": 84,
+        "allocatedUnits": 56,
+        "gapUnits": 28,
+        "forecastRange": {
+          "low": 54,
+          "high": 84
+        },
+        "channels": [
+          "partner"
+        ]
+      }
+    ],
+    "conditionalOptions": [],
+    "labelVersionWatch": [
+      {
+        "lot": "L1",
+        "shippableNowMarket": "DE",
+        "shippableNowWeek": 6,
+        "blockedMarket": "FR",
+        "currentBlockers": [
+          "version_or_contract_not_effective",
+          "label_delayed_not_cleared"
+        ],
+        "nextWeekStatus": "conditional_week_7_label_delayed_not_cleared",
+        "nextWeekBlockers": [
+          "label_delayed_not_cleared"
+        ],
+        "statement": "L1 第6周可按生效版本/贴标发 DE；FR 尚不可发，下一观察：F3 已知 delayed 到第7周，但没有新的 cleared 事实，不能自动视为可发"
+      },
+      {
+        "lot": "L2",
+        "shippableNowMarket": "FR",
+        "shippableNowWeek": 6,
+        "blockedMarket": "DE",
+        "currentBlockers": [
+          "version_or_contract_not_effective"
+        ],
+        "nextWeekStatus": "version_or_contract_not_effective",
+        "nextWeekBlockers": [
+          "version_or_contract_not_effective"
+        ],
+        "statement": "L2 第6周可按生效版本/贴标发 FR；DE 尚不可发，下一观察：stock.label_markets 已列该市场"
+      },
+      {
+        "lot": "L3",
+        "shippableNowMarket": "DE",
+        "shippableNowWeek": 6,
+        "blockedMarket": "FR",
+        "currentBlockers": [
+          "version_or_contract_not_effective",
+          "label_not_available"
+        ],
+        "nextWeekStatus": "version_or_contract_not_effective,label_not_available",
+        "nextWeekBlockers": [
+          "version_or_contract_not_effective",
+          "label_not_available"
+        ],
+        "statement": "L3 第6周可按生效版本/贴标发 DE；FR 尚不可发，下一观察：没有当地贴标市场标记或 cleared 记录"
+      },
+      {
+        "lot": "L4",
+        "shippableNowMarket": "FR",
+        "shippableNowWeek": 6,
+        "blockedMarket": "DE",
+        "currentBlockers": [
+          "version_or_contract_not_effective",
+          "label_not_available"
+        ],
+        "nextWeekStatus": "version_or_contract_not_effective,label_not_available",
+        "nextWeekBlockers": [
+          "version_or_contract_not_effective",
+          "label_not_available"
+        ],
+        "statement": "L4 第6周可按生效版本/贴标发 FR；DE 尚不可发，下一观察：没有当地贴标市场标记或 cleared 记录"
+      }
+    ],
+    "nextWeekSharedLotEffects": [
+      {
+        "lot": "L1",
+        "physicalUnits": 120,
+        "lockedUnits": 24,
+        "remainingUnits": 12,
+        "allocatedByMarket": {},
+        "firmMarkets": [
+          {
+            "market": "DE",
+            "availableWeek": 5,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [
+          {
+            "market": "FR",
+            "conditionalWeek": 7,
+            "code": "label_delayed_not_cleared"
+          }
+        ],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L2",
+        "physicalUnits": 120,
+        "lockedUnits": 80,
+        "remainingUnits": 40,
+        "allocatedByMarket": {},
+        "firmMarkets": [],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L3",
+        "physicalUnits": 88,
+        "lockedUnits": 0,
+        "remainingUnits": 0,
+        "allocatedByMarket": {},
+        "firmMarkets": [
+          {
+            "market": "DE",
+            "availableWeek": 5,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L4",
+        "physicalUnits": 96,
+        "lockedUnits": 0,
+        "remainingUnits": 0,
+        "allocatedByMarket": {},
+        "firmMarkets": [
+          {
+            "market": "FR",
+            "availableWeek": 6,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      }
+    ],
+    "routeBoard": [
+      {
+        "route": "EU->FR",
+        "travelWeeks": 1,
+        "unitsLimit": 120,
+        "remainingUnitsAfterPlan": 40,
+        "costPerCase": 14,
+        "caseCapacities": [
+          {
+            "market": "FR",
+            "sku": "T1",
+            "version": "v1",
+            "caseUnits": 10,
+            "maxWholeCasesByUnitLimit": 12
+          },
+          {
+            "market": "FR",
+            "sku": "T3",
+            "version": "v1",
+            "caseUnits": 8,
+            "maxWholeCasesByUnitLimit": 15
+          }
+        ]
+      },
+      {
+        "route": "FR->EU",
+        "travelWeeks": 1,
+        "unitsLimit": 64,
+        "remainingUnitsAfterPlan": 64,
+        "costPerCase": 11,
+        "caseCapacities": [
+          {
+            "market": "DE",
+            "sku": "T1",
+            "version": "v2",
+            "caseUnits": 12,
+            "maxWholeCasesByUnitLimit": 5
+          },
+          {
+            "market": "DE",
+            "sku": "T2",
+            "version": "v1",
+            "caseUnits": 8,
+            "maxWholeCasesByUnitLimit": 8
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "market": "DE",
+        "groupKey": "DE:T1+T2",
+        "members": [
+          "T1",
+          "T2"
+        ],
+        "forecastLowUnits": 92,
+        "forecastHighUnits": 168,
+        "plannedUnits": 172,
+        "gapUnits": 0,
+        "lots": [
+          "L1",
+          "L3"
+        ],
+        "note": "按当地替代合同组成需求组统一试配，不按每个 SKU 各算互不相干的补货量"
+      },
+      {
+        "market": "FR",
+        "groupKey": "FR:T1+T3",
+        "members": [
+          "T1",
+          "T3"
+        ],
+        "forecastLowUnits": 122,
+        "forecastHighUnits": 172,
+        "plannedUnits": 96,
+        "gapUnits": 76,
+        "lots": [
+          "L4"
+        ],
+        "note": "按当地替代合同组成需求组统一试配，不按每个 SKU 各算互不相干的补货量"
+      }
+    ],
+    "sharedLotEffects": [
+      {
+        "lot": "L1",
+        "physicalUnits": 120,
+        "lockedUnits": 24,
+        "remainingUnits": 12,
+        "allocatedByMarket": {
+          "DE": 84
+        },
+        "firmMarkets": [
+          {
+            "market": "DE",
+            "availableWeek": 5,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L2",
+        "physicalUnits": 120,
+        "lockedUnits": 80,
+        "remainingUnits": 40,
+        "allocatedByMarket": {},
+        "firmMarkets": [
+          {
+            "market": "FR",
+            "availableWeek": 5,
+            "route": "EU->FR:1w"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L3",
+        "physicalUnits": 88,
+        "lockedUnits": 0,
+        "remainingUnits": 0,
+        "allocatedByMarket": {
+          "DE": 88
+        },
+        "firmMarkets": [
+          {
+            "market": "DE",
+            "availableWeek": 5,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L4",
+        "physicalUnits": 96,
+        "lockedUnits": 0,
+        "remainingUnits": 0,
+        "allocatedByMarket": {
+          "FR": 96
+        },
+        "firmMarkets": [
+          {
+            "market": "FR",
+            "availableWeek": 6,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      }
+    ],
+    "approvalItems": [
+      "确认单 P1 按第6周发运将在第7周到，晚于第6周；需核查是否已有更早发运/在途证据或人工批准",
+      "FR/T1 可从 L2 转 4 箱；转仓需人工批准。第6周发运第7周才到，晚于目标第6周；若有第5周前已发运证据需人工确认",
+      "FR/T3 仍有缺口；合同替代方向 T1 缺少配对观察，不能自动试配"
+    ]
+  },
+  "trialLow": {
+    "meta": {
+      "asOf": 6,
+      "targetWeek": 6,
+      "scenario": "low",
+      "shipWeek": 6,
+      "includeProposed": false
+    },
+    "locks": [
+      {
+        "promotion": "P1",
+        "market": "FR",
+        "lot": "L2",
+        "sku": "T1",
+        "version": "v1",
+        "byWeek": 6,
+        "units": 80,
+        "state": "confirmed",
+        "reservationState": "locked",
+        "locked": true,
+        "consumed": false,
+        "released": false,
+        "caseUnits": 10,
+        "fullLockedCases": 8,
+        "remainderUnits": 0,
+        "touchedCases": 8,
+        "adjustable": false,
+        "releaseRule": "confirmed 促销/样品未取消前不得释放；退款或错发核验也不构成取消"
+      },
+      {
+        "promotion": "P2",
+        "market": "DE",
+        "lot": "L1",
+        "sku": "T1",
+        "version": "v2",
+        "byWeek": 6,
+        "units": 24,
+        "state": "confirmed",
+        "reservationState": "locked",
+        "locked": true,
+        "consumed": false,
+        "released": false,
+        "caseUnits": 12,
+        "fullLockedCases": 2,
+        "remainderUnits": 0,
+        "touchedCases": 2,
+        "adjustable": false,
+        "releaseRule": "confirmed 促销/样品未取消前不得释放；退款或错发核验也不构成取消"
+      },
+      {
+        "promotion": "P3",
+        "market": "DE",
+        "lot": "L3",
+        "sku": "T2",
+        "version": "v1",
+        "byWeek": 6,
+        "units": 32,
+        "state": "proposed",
+        "reservationState": "proposed_not_locked",
+        "locked": false,
+        "consumed": false,
+        "released": false,
+        "caseUnits": 8,
+        "fullLockedCases": 4,
+        "remainderUnits": 0,
+        "touchedCases": 4,
+        "adjustable": true,
+        "releaseRule": "proposed 仅用于预案，不锁定实物"
+      }
+    ],
+    "commitments": [
+      {
+        "promotion": "P1",
+        "market": "FR",
+        "lot": "L2",
+        "units": 80,
+        "touchedCases": 8,
+        "caseUnits": 10,
+        "dueWeek": 6,
+        "route": "EU->FR",
+        "transferUnits": 80,
+        "routeFeasible": true,
+        "shipWeek": 6,
+        "arrivalWeek": 7,
+        "latestShipWeek": 5,
+        "windowStatus": "late_for_commitment_week_from_current_ship_week",
+        "attributionPreserved": true,
+        "adjustable": false
+      },
+      {
+        "promotion": "P2",
+        "market": "DE",
+        "lot": "L1",
+        "units": 24,
+        "touchedCases": 2,
+        "caseUnits": 12,
+        "dueWeek": 6,
+        "route": "direct_or_same_node",
+        "transferUnits": 24,
+        "routeFeasible": true,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "windowStatus": "window_feasible_if_dispatched_by_latest_ship_week",
+        "attributionPreserved": true,
+        "adjustable": false
+      }
+    ],
+    "cases": [
+      {
+        "caseCode": "L2-FR-C01",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 1,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C02",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 2,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C03",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 3,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C04",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 4,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C05",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 5,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C06",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 6,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C07",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 7,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C08",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 8,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L1-DE-C01",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 1,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P2"
+        ],
+        "promotion": "P2",
+        "reason": "P2 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L1-DE-C02",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 2,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P2"
+        ],
+        "promotion": "P2",
+        "reason": "P2 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L1-DE-C03",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 3,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L1-DE-C04",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 4,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L1-DE-C05",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 5,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L1-DE-C06",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 6,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T1 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C01",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 1,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C02",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 2,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C03",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 3,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C04",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 4,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C05",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 5,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C06",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 6,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L3-DE-C07",
+        "lot": "L3",
+        "market": "DE",
+        "sku": "T2",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 7,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T2 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C01",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 1,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C02",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 2,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C03",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 3,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C04",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 4,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C05",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 5,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C06",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 6,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C07",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 7,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "T3 首选需求试配"
+      },
+      {
+        "caseCode": "L4-FR-C08",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 8,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "替代 T1 的试配建议"
+      },
+      {
+        "caseCode": "L4-FR-C09",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 9,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "替代 T1 的试配建议"
+      },
+      {
+        "caseCode": "L4-FR-C10",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 10,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "替代 T1 的试配建议"
+      },
+      {
+        "caseCode": "L4-FR-C11",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 11,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "替代 T1 的试配建议"
+      },
+      {
+        "caseCode": "L4-FR-C12",
+        "lot": "L4",
+        "market": "FR",
+        "sku": "T3",
+        "version": "v1",
+        "caseUnits": 8,
+        "indexInDestinationPack": 12,
+        "status": "suggested_allocation",
+        "adjustable": true,
+        "requiresManualApproval": false,
+        "reason": "替代 T1 的试配建议"
+      }
+    ],
+    "nonAdjustableCases": [
+      {
+        "caseCode": "L2-FR-C01",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 1,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C02",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 2,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C03",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 3,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C04",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 4,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C05",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 5,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C06",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 6,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C07",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 7,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L2-FR-C08",
+        "lot": "L2",
+        "market": "FR",
+        "sku": "T1",
+        "version": "v1",
+        "caseUnits": 10,
+        "indexInDestinationPack": 8,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P1"
+        ],
+        "promotion": "P1",
+        "reason": "P1 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L1-DE-C01",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 1,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P2"
+        ],
+        "promotion": "P2",
+        "reason": "P2 为 locked 承诺/预案锁定；未取消前不可调"
+      },
+      {
+        "caseCode": "L1-DE-C02",
+        "lot": "L1",
+        "market": "DE",
+        "sku": "T1",
+        "version": "v2",
+        "caseUnits": 12,
+        "indexInDestinationPack": 2,
+        "status": "locked_full",
+        "adjustable": false,
+        "promotions": [
+          "P2"
+        ],
+        "promotion": "P2",
+        "reason": "P2 为 locked 承诺/预案锁定；未取消前不可调"
+      }
+    ],
+    "caseSummary": [
+      {
+        "market": "DE",
+        "lockedCases": 2,
+        "suggestedCases": 11,
+        "substitutionCases": 0,
+        "onTimeCases": 11,
+        "latePossibleCases": 0
+      },
+      {
+        "market": "FR",
+        "lockedCases": 8,
+        "suggestedCases": 12,
+        "substitutionCases": 5,
+        "onTimeCases": 12,
+        "latePossibleCases": 4
+      }
+    ],
+    "allocations": [
+      {
+        "market": "DE",
+        "demandSku": "T1",
+        "shippedSku": "T1",
+        "shippedVersion": "v2",
+        "lot": "L1",
+        "cases": 4,
+        "units": 48,
+        "caseUnits": 12,
+        "substitution": false,
+        "baseline": true,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "meetsTargetWeek": true,
+        "route": "direct_or_same_node",
+        "caseCodes": [
+          "L1-DE-C03",
+          "L1-DE-C04",
+          "L1-DE-C05",
+          "L1-DE-C06"
+        ]
+      },
+      {
+        "market": "DE",
+        "demandSku": "T2",
+        "shippedSku": "T2",
+        "shippedVersion": "v1",
+        "lot": "L3",
+        "cases": 7,
+        "units": 56,
+        "caseUnits": 8,
+        "substitution": false,
+        "baseline": true,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "meetsTargetWeek": true,
+        "route": "direct_or_same_node",
+        "caseCodes": [
+          "L3-DE-C01",
+          "L3-DE-C02",
+          "L3-DE-C03",
+          "L3-DE-C04",
+          "L3-DE-C05",
+          "L3-DE-C06",
+          "L3-DE-C07"
+        ]
+      },
+      {
+        "market": "FR",
+        "demandSku": "T3",
+        "shippedSku": "T3",
+        "shippedVersion": "v1",
+        "lot": "L4",
+        "cases": 7,
+        "units": 56,
+        "caseUnits": 8,
+        "substitution": false,
+        "baseline": true,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "meetsTargetWeek": true,
+        "route": "direct_or_same_node",
+        "caseCodes": [
+          "L4-FR-C01",
+          "L4-FR-C02",
+          "L4-FR-C03",
+          "L4-FR-C04",
+          "L4-FR-C05",
+          "L4-FR-C06",
+          "L4-FR-C07"
+        ]
+      },
+      {
+        "market": "FR",
+        "demandSku": "T1",
+        "shippedSku": "T3",
+        "shippedVersion": "v1",
+        "lot": "L4",
+        "cases": 5,
+        "units": 40,
+        "caseUnits": 8,
+        "substitution": true,
+        "baseline": true,
+        "shipWeek": 6,
+        "arrivalWeek": 6,
+        "latestShipWeek": 6,
+        "meetsTargetWeek": true,
+        "route": "direct_or_same_node",
+        "caseCodes": [
+          "L4-FR-C08",
+          "L4-FR-C09",
+          "L4-FR-C10",
+          "L4-FR-C11",
+          "L4-FR-C12"
+        ]
+      }
+    ],
+    "transferProposals": [
+      {
+        "kind": "confirmed_commitment",
+        "promotion": "P1",
+        "lot": "L2",
+        "sku": "T1",
+        "version": "v1",
+        "market": "FR",
+        "fromWarehouse": "EU",
+        "toWarehouse": "FR",
+        "cases": 8,
+        "units": 80,
+        "shipWeek": 6,
+        "travelWeeks": 1,
+        "arrivalWeek": 7,
+        "latestShipWeek": 5,
+        "cost": 112,
+        "meetsWeek": false,
+        "status": "commitment_window_gap",
+        "approvalRequired": false,
+        "note": "批号归属和促销锁定不变；这里只提示履约运输窗口"
+      },
+      {
+        "kind": "late_possible_transfer",
+        "market": "FR",
+        "forDemandSku": "T1",
+        "lot": "L2",
+        "sku": "T1",
+        "version": "v1",
+        "fromWarehouse": "EU",
+        "toWarehouse": "FR",
+        "route": "EU->FR",
+        "travelWeeks": 1,
+        "possibleCases": 4,
+        "possibleUnits": 40,
+        "caseUnits": 10,
+        "shipWeek": 6,
+        "arrivalWeek": 7,
+        "latestShipWeek": 5,
+        "meetsTargetWeek": false,
+        "approvalRequired": true,
+        "status": "late_for_target_week",
+        "note": "第6周发运第7周才到，晚于目标第6周；若有第5周前已发运证据需人工确认"
+      }
+    ],
+    "lateOptions": [
+      {
+        "kind": "late_possible_transfer",
+        "market": "FR",
+        "forDemandSku": "T1",
+        "lot": "L2",
+        "sku": "T1",
+        "version": "v1",
+        "fromWarehouse": "EU",
+        "toWarehouse": "FR",
+        "route": "EU->FR",
+        "travelWeeks": 1,
+        "possibleCases": 4,
+        "possibleUnits": 40,
+        "caseUnits": 10,
+        "shipWeek": 6,
+        "arrivalWeek": 7,
+        "latestShipWeek": 5,
+        "meetsTargetWeek": false,
+        "approvalRequired": true,
+        "status": "late_for_target_week",
+        "note": "第6周发运第7周才到，晚于目标第6周；若有第5周前已发运证据需人工确认"
+      }
+    ],
+    "gaps": [
+      {
+        "market": "FR",
+        "requestedSku": "T1",
+        "scenario": "low",
+        "requiredUnits": 68,
+        "allocatedUnits": 40,
+        "gapUnits": 28,
+        "forecastRange": {
+          "low": 68,
+          "high": 88
+        },
+        "channels": [
+          "partner"
+        ]
+      }
+    ],
+    "conditionalOptions": [],
+    "labelVersionWatch": [
+      {
+        "lot": "L1",
+        "shippableNowMarket": "DE",
+        "shippableNowWeek": 6,
+        "blockedMarket": "FR",
+        "currentBlockers": [
+          "version_or_contract_not_effective",
+          "label_delayed_not_cleared"
+        ],
+        "nextWeekStatus": "conditional_week_7_label_delayed_not_cleared",
+        "nextWeekBlockers": [
+          "label_delayed_not_cleared"
+        ],
+        "statement": "L1 第6周可按生效版本/贴标发 DE；FR 尚不可发，下一观察：F3 已知 delayed 到第7周，但没有新的 cleared 事实，不能自动视为可发"
+      },
+      {
+        "lot": "L2",
+        "shippableNowMarket": "FR",
+        "shippableNowWeek": 6,
+        "blockedMarket": "DE",
+        "currentBlockers": [
+          "version_or_contract_not_effective"
+        ],
+        "nextWeekStatus": "version_or_contract_not_effective",
+        "nextWeekBlockers": [
+          "version_or_contract_not_effective"
+        ],
+        "statement": "L2 第6周可按生效版本/贴标发 FR；DE 尚不可发，下一观察：stock.label_markets 已列该市场"
+      },
+      {
+        "lot": "L3",
+        "shippableNowMarket": "DE",
+        "shippableNowWeek": 6,
+        "blockedMarket": "FR",
+        "currentBlockers": [
+          "version_or_contract_not_effective",
+          "label_not_available"
+        ],
+        "nextWeekStatus": "version_or_contract_not_effective,label_not_available",
+        "nextWeekBlockers": [
+          "version_or_contract_not_effective",
+          "label_not_available"
+        ],
+        "statement": "L3 第6周可按生效版本/贴标发 DE；FR 尚不可发，下一观察：没有当地贴标市场标记或 cleared 记录"
+      },
+      {
+        "lot": "L4",
+        "shippableNowMarket": "FR",
+        "shippableNowWeek": 6,
+        "blockedMarket": "DE",
+        "currentBlockers": [
+          "version_or_contract_not_effective",
+          "label_not_available"
+        ],
+        "nextWeekStatus": "version_or_contract_not_effective,label_not_available",
+        "nextWeekBlockers": [
+          "version_or_contract_not_effective",
+          "label_not_available"
+        ],
+        "statement": "L4 第6周可按生效版本/贴标发 FR；DE 尚不可发，下一观察：没有当地贴标市场标记或 cleared 记录"
+      }
+    ],
+    "nextWeekSharedLotEffects": [
+      {
+        "lot": "L1",
+        "physicalUnits": 120,
+        "lockedUnits": 24,
+        "remainingUnits": 48,
+        "allocatedByMarket": {},
+        "firmMarkets": [
+          {
+            "market": "DE",
+            "availableWeek": 5,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [
+          {
+            "market": "FR",
+            "conditionalWeek": 7,
+            "code": "label_delayed_not_cleared"
+          }
+        ],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L2",
+        "physicalUnits": 120,
+        "lockedUnits": 80,
+        "remainingUnits": 40,
+        "allocatedByMarket": {},
+        "firmMarkets": [],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L3",
+        "physicalUnits": 88,
+        "lockedUnits": 0,
+        "remainingUnits": 32,
+        "allocatedByMarket": {},
+        "firmMarkets": [
+          {
+            "market": "DE",
+            "availableWeek": 5,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L4",
+        "physicalUnits": 96,
+        "lockedUnits": 0,
+        "remainingUnits": 0,
+        "allocatedByMarket": {},
+        "firmMarkets": [
+          {
+            "market": "FR",
+            "availableWeek": 6,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      }
+    ],
+    "routeBoard": [
+      {
+        "route": "EU->FR",
+        "travelWeeks": 1,
+        "unitsLimit": 120,
+        "remainingUnitsAfterPlan": 40,
+        "costPerCase": 14,
+        "caseCapacities": [
+          {
+            "market": "FR",
+            "sku": "T1",
+            "version": "v1",
+            "caseUnits": 10,
+            "maxWholeCasesByUnitLimit": 12
+          },
+          {
+            "market": "FR",
+            "sku": "T3",
+            "version": "v1",
+            "caseUnits": 8,
+            "maxWholeCasesByUnitLimit": 15
+          }
+        ]
+      },
+      {
+        "route": "FR->EU",
+        "travelWeeks": 1,
+        "unitsLimit": 64,
+        "remainingUnitsAfterPlan": 64,
+        "costPerCase": 11,
+        "caseCapacities": [
+          {
+            "market": "DE",
+            "sku": "T1",
+            "version": "v2",
+            "caseUnits": 12,
+            "maxWholeCasesByUnitLimit": 5
+          },
+          {
+            "market": "DE",
+            "sku": "T2",
+            "version": "v1",
+            "caseUnits": 8,
+            "maxWholeCasesByUnitLimit": 8
+          }
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "market": "DE",
+        "groupKey": "DE:T1+T2",
+        "members": [
+          "T1",
+          "T2"
+        ],
+        "forecastLowUnits": 92,
+        "forecastHighUnits": 168,
+        "plannedUnits": 104,
+        "gapUnits": 0,
+        "lots": [
+          "L1",
+          "L3"
+        ],
+        "note": "按当地替代合同组成需求组统一试配，不按每个 SKU 各算互不相干的补货量"
+      },
+      {
+        "market": "FR",
+        "groupKey": "FR:T1+T3",
+        "members": [
+          "T1",
+          "T3"
+        ],
+        "forecastLowUnits": 122,
+        "forecastHighUnits": 172,
+        "plannedUnits": 96,
+        "gapUnits": 28,
+        "lots": [
+          "L4"
+        ],
+        "note": "按当地替代合同组成需求组统一试配，不按每个 SKU 各算互不相干的补货量"
+      }
+    ],
+    "sharedLotEffects": [
+      {
+        "lot": "L1",
+        "physicalUnits": 120,
+        "lockedUnits": 24,
+        "remainingUnits": 48,
+        "allocatedByMarket": {
+          "DE": 48
+        },
+        "firmMarkets": [
+          {
+            "market": "DE",
+            "availableWeek": 5,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L2",
+        "physicalUnits": 120,
+        "lockedUnits": 80,
+        "remainingUnits": 40,
+        "allocatedByMarket": {},
+        "firmMarkets": [
+          {
+            "market": "FR",
+            "availableWeek": 5,
+            "route": "EU->FR:1w"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L3",
+        "physicalUnits": 88,
+        "lockedUnits": 0,
+        "remainingUnits": 32,
+        "allocatedByMarket": {
+          "DE": 56
+        },
+        "firmMarkets": [
+          {
+            "market": "DE",
+            "availableWeek": 5,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      },
+      {
+        "lot": "L4",
+        "physicalUnits": 96,
+        "lockedUnits": 0,
+        "remainingUnits": 0,
+        "allocatedByMarket": {
+          "FR": 96
+        },
+        "firmMarkets": [
+          {
+            "market": "FR",
+            "availableWeek": 6,
+            "route": "direct"
+          }
+        ],
+        "conditionalMarkets": [],
+        "effect": "同一批实物分配给一个市场后，会减少另一市场可试配量；转仓建议必须人工批准"
+      }
+    ],
+    "approvalItems": [
+      "确认单 P1 按第6周发运将在第7周到，晚于第6周；需核查是否已有更早发运/在途证据或人工批准",
+      "FR/T1 可从 L2 转 4 箱；转仓需人工批准。第6周发运第7周才到，晚于目标第6周；若有第5周前已发运证据需人工确认"
+    ]
+  },
+  "latestShipTrial": {
+    "shipWeek": 5,
+    "gaps": [
+      {
+        "market": "FR",
+        "requestedSku": "T1",
+        "scenario": "high",
+        "requiredUnits": 88,
+        "allocatedUnits": 72,
+        "gapUnits": 16,
+        "forecastRange": {
+          "low": 68,
+          "high": 88
+        },
+        "channels": [
+          "partner"
+        ]
+      },
+      {
+        "market": "FR",
+        "requestedSku": "T3",
+        "scenario": "high",
+        "requiredUnits": 84,
+        "allocatedUnits": 64,
+        "gapUnits": 20,
+        "forecastRange": {
+          "low": 54,
+          "high": 84
+        },
+        "channels": [
+          "partner"
+        ]
+      }
+    ],
+    "approvalItems": [
+      "建议将 L2 的 4 箱 T1/v1 从 EU 转至 FR（FR），需人工批准",
+      "FR/T3 仍有缺口；合同替代方向 T1 缺少配对观察，不能自动试配"
+    ],
+    "transferProposals": [
+      {
+        "kind": "trial_reallocation",
+        "market": "FR",
+        "demandSku": "T1",
+        "shippedSku": "T1",
+        "shippedVersion": "v1",
+        "lot": "L2",
+        "cases": 4,
+        "units": 40,
+        "caseUnits": 10,
+        "substitution": false,
+        "baseline": true,
+        "shipWeek": 5,
+        "arrivalWeek": 6,
+        "latestShipWeek": 5,
+        "meetsTargetWeek": true,
+        "route": "EU->FR",
+        "caseCodes": [
+          "L2-FR-C09",
+          "L2-FR-C10",
+          "L2-FR-C11",
+          "L2-FR-C12"
+        ],
+        "fromWarehouse": "EU",
+        "toWarehouse": "FR",
+        "travelWeeks": 1,
+        "cost": 56,
+        "status": "needs_manual_approval",
+        "approvalRequired": true,
+        "note": "试配不会自动改调拨；整箱转仓需人工批准"
+      }
+    ]
+  },
+  "trialRange": {
+    "low": {
+      "gaps": [
+        {
+          "market": "FR",
+          "requestedSku": "T1",
+          "scenario": "low",
+          "requiredUnits": 68,
+          "allocatedUnits": 40,
+          "gapUnits": 28,
+          "forecastRange": {
+            "low": 68,
+            "high": 88
+          },
+          "channels": [
+            "partner"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "market": "DE",
+          "groupKey": "DE:T1+T2",
+          "members": [
+            "T1",
+            "T2"
+          ],
+          "forecastLowUnits": 92,
+          "forecastHighUnits": 168,
+          "plannedUnits": 104,
+          "gapUnits": 0,
+          "lots": [
+            "L1",
+            "L3"
+          ],
+          "note": "按当地替代合同组成需求组统一试配，不按每个 SKU 各算互不相干的补货量"
+        },
+        {
+          "market": "FR",
+          "groupKey": "FR:T1+T3",
+          "members": [
+            "T1",
+            "T3"
+          ],
+          "forecastLowUnits": 122,
+          "forecastHighUnits": 172,
+          "plannedUnits": 96,
+          "gapUnits": 28,
+          "lots": [
+            "L4"
+          ],
+          "note": "按当地替代合同组成需求组统一试配，不按每个 SKU 各算互不相干的补货量"
+        }
+      ],
+      "allocations": 4
+    },
+    "high": {
+      "gaps": [
+        {
+          "market": "FR",
+          "requestedSku": "T1",
+          "scenario": "high",
+          "requiredUnits": 88,
+          "allocatedUnits": 40,
+          "gapUnits": 48,
+          "forecastRange": {
+            "low": 68,
+            "high": 88
+          },
+          "channels": [
+            "partner"
+          ]
+        },
+        {
+          "market": "FR",
+          "requestedSku": "T3",
+          "scenario": "high",
+          "requiredUnits": 84,
+          "allocatedUnits": 56,
+          "gapUnits": 28,
+          "forecastRange": {
+            "low": 54,
+            "high": 84
+          },
+          "channels": [
+            "partner"
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "market": "DE",
+          "groupKey": "DE:T1+T2",
+          "members": [
+            "T1",
+            "T2"
+          ],
+          "forecastLowUnits": 92,
+          "forecastHighUnits": 168,
+          "plannedUnits": 172,
+          "gapUnits": 0,
+          "lots": [
+            "L1",
+            "L3"
+          ],
+          "note": "按当地替代合同组成需求组统一试配，不按每个 SKU 各算互不相干的补货量"
+        },
+        {
+          "market": "FR",
+          "groupKey": "FR:T1+T3",
+          "members": [
+            "T1",
+            "T3"
+          ],
+          "forecastLowUnits": 122,
+          "forecastHighUnits": 172,
+          "plannedUnits": 96,
+          "gapUnits": 76,
+          "lots": [
+            "L4"
+          ],
+          "note": "按当地替代合同组成需求组统一试配，不按每个 SKU 各算互不相干的补货量"
+        }
+      ],
+      "allocations": 6
+    }
+  }
+}

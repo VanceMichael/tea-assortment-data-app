@@ -1,0 +1,150 @@
+{
+  "entries": [
+    {
+      "table": "weekly-stock",
+      "op": "append",
+      "row": {
+        "week": "6",
+        "market": "DE",
+        "channel": "direct",
+        "sku": "T1",
+        "version": "v2",
+        "opening_units": "96",
+        "known_week": "6",
+        "window": "open"
+      }
+    },
+    {
+      "table": "weekly-stock",
+      "op": "append",
+      "row": {
+        "week": "6",
+        "market": "DE",
+        "channel": "direct",
+        "sku": "T2",
+        "version": "v1",
+        "opening_units": "88",
+        "known_week": "6",
+        "window": "open"
+      }
+    },
+    {
+      "table": "weekly-stock",
+      "op": "append",
+      "row": {
+        "week": "6",
+        "market": "FR",
+        "channel": "partner",
+        "sku": "T1",
+        "version": "v1",
+        "opening_units": "40",
+        "known_week": "6",
+        "window": "open"
+      }
+    },
+    {
+      "table": "weekly-stock",
+      "op": "append",
+      "row": {
+        "week": "6",
+        "market": "FR",
+        "channel": "partner",
+        "sku": "T3",
+        "version": "v1",
+        "opening_units": "96",
+        "known_week": "6",
+        "window": "open"
+      }
+    },
+    {
+      "table": "exposures",
+      "op": "append",
+      "row": {
+        "week": "6",
+        "market": "DE",
+        "channel": "direct",
+        "sku": "T1",
+        "available_hours": "42",
+        "visible_oos_hours": "2",
+        "observed_sessions": "165"
+      }
+    },
+    {
+      "table": "exposures",
+      "op": "append",
+      "row": {
+        "week": "6",
+        "market": "FR",
+        "channel": "partner",
+        "sku": "T1",
+        "available_hours": "38",
+        "visible_oos_hours": "4",
+        "observed_sessions": "150"
+      }
+    },
+    {
+      "table": "commerce",
+      "op": "append",
+      "row": {
+        "order": "W6DE1",
+        "week": "6",
+        "market": "DE",
+        "channel": "direct",
+        "requested": "T1",
+        "shipped": "T1",
+        "version": "v2",
+        "units": "58",
+        "refund_week": "",
+        "reason": "none"
+      }
+    },
+    {
+      "table": "commerce",
+      "op": "append",
+      "row": {
+        "order": "W6DE2",
+        "week": "6",
+        "market": "DE",
+        "channel": "direct",
+        "requested": "T2",
+        "shipped": "T2",
+        "version": "v1",
+        "units": "72",
+        "refund_week": "",
+        "reason": "none"
+      }
+    },
+    {
+      "table": "commerce",
+      "op": "append",
+      "row": {
+        "order": "W6FR1",
+        "week": "6",
+        "market": "FR",
+        "channel": "partner",
+        "requested": "T1",
+        "shipped": "T1",
+        "version": "v1",
+        "units": "74",
+        "refund_week": "",
+        "reason": "none"
+      }
+    },
+    {
+      "table": "commerce",
+      "op": "append",
+      "row": {
+        "order": "W6FR2",
+        "week": "6",
+        "market": "FR",
+        "channel": "partner",
+        "requested": "T3",
+        "shipped": "T3",
+        "version": "v1",
+        "units": "68",
+        "refund_week": "",
+        "reason": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "table": "commerce",
+      "op": "upsert",
+      "row": {
+        "order": "PROMO-MISS-1",
+        "week": "5",
+        "market": "FR",
+        "channel": "partner",
+        "requested": "T1",
+        "shipped": "T3",
+        "version": "v1",
+        "units": "18",
+        "refund_week": "6",
+        "reason": "promo_misship:P1"
+      }
+    }
+  ]
+}

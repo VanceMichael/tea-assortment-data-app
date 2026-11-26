@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "table": "promos",
+      "op": "upsert",
+      "row": {
+        "promotion": "P2",
+        "market": "DE",
+        "lot": "L1",
+        "by_week": "6",
+        "units": "24",
+        "state": "cancelled"
+      }
+    }
+  ]
+}
